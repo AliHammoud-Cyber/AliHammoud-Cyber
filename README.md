@@ -1,11 +1,11 @@
-## Hi there 👋
+## Hi there 
 I'm Ali Hammoud 
 
-🎓 Bachelor of Cybersecurity | La Trobe University
+ Bachelor of Cybersecurity | La Trobe University
 
-📍 Melbourne, Australia
+ Melbourne, Australia
 
-## 👨‍💻 About Me
+##  About Me
 
 I am a recent Cybersecurity graduate passionate about 
 security operations, threat intelligence, digital forensics 
@@ -26,7 +26,7 @@ projects.
 - Network Traffic Analysis
 - Cybersecurity Fundamentals
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - CompTIA Security+
 - Security Operations (SOC)
@@ -34,21 +34,14 @@ projects.
 - Cyber Threat Intelligence
 - Security Automation
 
-## 📂 Upcoming Cybersecurity Projects
 
-- Wireshark Network Traffic Investigation
-- Phishing Email Analysis
-- Cyber Threat Intelligence Investigation
-- Digital Forensics Investigation
-- Python Security Automation
-
-## 🎯 Career Goals
+##  Career Goals
 
 I am seeking graduate and entry-level opportunities in 
 cybersecurity, where I can apply my knowledge, develop 
 my technical skills and contribute to protecting organisations 
 against cyber threats.
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/ali-hammoud-25a991288/)
